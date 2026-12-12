@@ -1,0 +1,10 @@
+# Requirements for CNWAT Temporal Attendance
+# Note: Phase 1 relies exclusively on Python 3 standard library modules
+# (socket, threading, struct, json, logging, argparse, configparser).
+#
+# Future phases will utilize:
+# psutil>=5.9.0      # Resource measurements
+# matplotlib>=3.7.0  # Timeline visualizer
+# pandas>=2.0.0      # Experiment analysis
+flask>=3.0.0         # Teacher Web Dashboard (Step 5)
+
